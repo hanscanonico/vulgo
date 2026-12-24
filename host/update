@@ -1,0 +1,41 @@
+#!/bin/sh
+# Brings this machine up to date with the main branch; a timer calls it every two minutes. "host/update --now" also starts the site.
+# What has been read aloud stays on its shelf, outside the repository, with the voice model.
+set -eu
+cd "$(dirname "$0")/.."
+export STATE="${STATE:-$HOME/.local/share/vulgo}" RUN_AS="$(id -u):$(id -g)"
+mkdir -p "$STATE/shelf" "$STATE/model"
+exec 9>"$STATE/update.lock"
+flock -n 9 || exit 0
+
+git fetch -q origin main
+if [ "$(git rev-parse HEAD)" != "$(git rev-parse origin/main)" ]; then
+  git merge -q --ff-only origin/main
+  rm -f .git/failed
+  echo "now at $(git log -1 --format='%h %s')"
+  exec ./host/update "$@" # this file may have changed too
+fi
+# a version is noted once it is up: a failed start is tried again twenty minutes later
+if [ "${1:-}" != "--now" ]; then
+  [ "$(cat .git/up 2>/dev/null)" != "$(git rev-parse HEAD)" ] || exit 0
+  [ -z "$(find .git/failed -mmin -20 2>/dev/null)" ] || exit 0
+fi
+
+# the voice is built again only when its folder has changed
+VOICE_TAG=$(git rev-parse HEAD:voice | cut -c1-12)
+export VOICE_TAG
+compose() { docker compose -f host/compose.yml "$@"; }
+if voice/model.sh "$STATE/model" \
+  && { docker image inspect "vulgo-voice:$VOICE_TAG" >/dev/null 2>&1 || docker build -q -t "vulgo-voice:$VOICE_TAG" voice; } \
+  && compose up -d --remove-orphans && compose restart web && compose up -d --wait --wait-timeout 150 \
+  && curl -fsS -o /dev/null http://127.0.0.1:8180/say/york/nox; then
+  rm -f .git/failed
+  git rev-parse HEAD > .git/up
+  docker images --format '{{.Tag}}' vulgo-voice | grep -vx "$VOICE_TAG" | while read -r old; do docker image rm "vulgo-voice:$old" >/dev/null 2>&1 || true; done
+  echo "the site is up, and it speaks"
+else
+  rm -f .git/up
+  touch .git/failed
+  echo "the site did not start"
+  exit 1
+fi

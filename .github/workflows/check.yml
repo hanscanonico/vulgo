@@ -1,0 +1,32 @@
+name: Checks
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  parts: # the engine, the texts, the server; and that what is published is what the tools give
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with: { node-version: 24 }
+      - run: node --test tests/unit.test.mjs
+      - run: sh -n host/update && sh -n host/setup && sh -n voice/model.sh && python3 -m py_compile voice/voice.py
+  page: # the site in a real browser, with a pretended voice
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy: { fail-fast: false, matrix: { browser: [chromium, firefox] } }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with: { node-version: 24 }
+      - run: npm install --no-save --prefix /tmp/pw playwright-core@1.66.1 && node /tmp/pw/node_modules/playwright-core/cli.js install --with-deps ${{ matrix.browser }}
+      - run: |
+          sudo apt-get install -y --no-install-recommends xvfb libegl1 libegl-mesa0 libgl1 libglx-mesa0 libgl1-mesa-dri libgbm1 pulseaudio pulseaudio-utils
+          pulseaudio --daemonize --exit-idle-time=-1 && pactl load-module module-null-sink sink_name=nowhere && pactl set-default-sink nowhere
+        if: matrix.browser == 'firefox' # it draws only on a screen and plays only on a sound card; both are pretended here, and the processor draws
+      - run: ${{ matrix.browser == 'firefox' && 'xvfb-run -a -s "-screen 0 1920x1200x24 +extension GLX"' || '' }} node tests/page.mjs ${{ matrix.browser }}
+        env: { PLAYWRIGHT_CORE: /tmp/pw/node_modules/playwright-core, SCREEN: "${{ matrix.browser == 'firefox' && '1' || '' }}", LIBGL_ALWAYS_SOFTWARE: "1" }

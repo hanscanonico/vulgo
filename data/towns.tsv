@@ -1,0 +1,460 @@
+region	now	classical	form	en	fr	lat	lon
+britain	-	Eburacum	Eburācum	York	York	53.96	-1.09
+britain	-	Londinium	Londinium	London	Londres	51.51	-0.10
+britain	-	Lindum	Lindum	Lincoln	Lincoln	53.23	-0.54
+britain	-	Deva	Dēva	Chester	Chester	53.19	-2.89
+britain	-	Isca Silurum	Isca	Caerleon	Caerleon	51.61	-2.96
+britain	-	Isca Dumnoniorum	Isca	Exeter	Exeter	50.72	-3.53
+britain	-	Glevum	Glēvum	Gloucester	Gloucester	51.86	-2.25
+britain	-	Corinium	Corinium	Cirencester	Cirencester	51.71	-1.97
+britain	-	Verulamium	Verulāmium	St Albans	St Albans	51.75	-0.36
+britain	-	Camulodunum	Camulodūnum	Colchester	Colchester	51.89	0.90
+britain	-	Durovernum	Durovernum	Canterbury	Cantorbéry	51.28	1.08
+britain	-	Dubris	Dubrīs	Dover	Douvres	51.13	1.31
+britain	-	Ratae	Ratīs	Leicester	Leicester	52.64	-1.14
+britain	-	Calleva	Calleva	Silchester	Silchester	51.36	-1.08
+britain	-	Venta Belgarum	Venta	Winchester	Winchester	51.06	-1.31
+britain	-	Venta Icenorum	Venta	Caistor St Edmund	Caistor St Edmund	52.58	1.29
+britain	-	Durnovaria	Durnovāria	Dorchester	Dorchester	50.72	-2.44
+britain	-	Aquae Sulis	Aquīs	Bath	Bath	51.38	-2.36
+britain	-	Luguvalium	Luguvalium	Carlisle	Carlisle	54.90	-2.94
+britain	-	Viroconium	Viroconium	Wroxeter	Wroxeter	52.67	-2.64
+britain	-	Segontium	Segontium	Caernarfon	Caernarfon	53.14	-4.27
+britain	-	Moridunum	Moridūnum	Carmarthen	Carmarthen	51.86	-4.30
+britain	-	Mamucium	Mamucium	Manchester	Manchester	53.48	-2.25
+britain	-	Vindolanda	Vindolanda	Vindolanda	Vindolanda	54.99	-2.36
+britain	-	Cataractonium	Cataractōnium	Catterick	Catterick	54.38	-1.65
+gaul	fr	Lutetia	Parīsiīs	Paris	Paris	48.85	2.35
+gaul	fr	Caesarodunum	Turonīs	Tours	Tours	47.40	0.69
+gaul	fr	Iuliomagus	Andecāvīs	Angers	Angers	47.47	-0.55
+gaul	roa-gal	Portus Namnetum	Namnētīs	Nantes	Nantes	47.22	-1.55
+gaul	roa-gal	Condate	Redonīs	Rennes	Rennes	48.11	-1.68
+gaul	roa-gal	Darioritum	Venetīs	Vannes	Vannes	47.66	-2.76
+gaul	roa-gal	Fanum Martis	Coriosolitīs	Corseul	Corseul	48.48	-2.17
+gaul	fr	Vindinum	Cenomannīs	Le Mans	Le Mans	48.01	0.20
+gaul	fr	Cenabum	Aureliānīs	Orléans	Orléans	47.90	1.91
+gaul	fr	Autricum	Carnūtīs	Chartres	Chartres	48.44	1.49
+gaul	fr	Agedincum	Senonīs	Sens	Sens	48.20	3.28
+gaul	roa-brg	Autessiodurum	Autissiodūrum	Auxerre	Auxerre	47.80	3.57
+gaul	fr	Melodunum	Melodūnum	Melun	Melun	48.54	2.66
+gaul	fr	Iatinum	Meldīs	Meaux	Meaux	48.96	2.88
+gaul	roa-cha	Durocortorum	Rēmīs	Reims	Reims	49.25	4.03
+gaul	roa-cha	Durocatalaunum	Catalaunīs	Châlons	Châlons	48.96	4.36
+gaul	roa-cha	Augustobona	Tricassīs	Troyes	Troyes	48.30	4.08
+gaul	roa-cha	Andemantunnum	Lingonīs	Langres	Langres	47.86	5.33
+gaul	pcd	Augusta Suessionum	Suessiōnīs	Soissons	Soissons	49.38	3.32
+gaul	pcd	Samarobriva	Ambiānīs	Amiens	Amiens	49.89	2.30
+gaul	pcd	Nemetacum	Atrebatīs	Arras	Arras	50.29	2.78
+gaul	pcd	Gesoriacum	Bonōnia	Boulogne-sur-Mer	Boulogne-sur-Mer	50.73	1.61
+gaul	pcd	Cameracum	Camerācum	Cambrai	Cambrai	50.18	3.23
+gaul	pcd	Bagacum	Bagācum	Bavay	Bavay	50.30	3.79
+gaul	pcd	Turnacum	Turnācum	Tournai	Tournai	50.61	3.39
+gaul	pcd	Noviomagus	Noviomagum	Noyon	Noyon	49.58	3.00
+gaul	nrf	Rotomagus	Rotomagum	Rouen	Rouen	49.44	1.10
+gaul	nrf	Iuliobona	Jūliobona	Lillebonne	Lillebonne	49.52	0.54
+gaul	nrf	Noviomagus Lexoviorum	Lexoviīs	Lisieux	Lisieux	49.15	0.23
+gaul	nrf	Augustodurum	Bajocassīs	Bayeux	Bayeux	49.28	-0.70
+gaul	nrf	Legedia	Abrincātīs	Avranches	Avranches	48.68	-1.36
+gaul	nrf	Cosedia	Constantia	Coutances	Coutances	49.05	-1.44
+gaul	nrf	Mediolanum Aulercorum	Ebroīcīs	Évreux	Évreux	49.02	1.15
+gaul	wa	Namucum	Namūcum	Namur	Namur	50.46	4.87
+gaul	roa-lor	Divodurum	Mettīs	Metz	Metz	49.12	6.18
+gaul	roa-lor	Tullum	Tullum	Toul	Toul	48.68	5.89
+gaul	roa-lor	Virodunum	Virodūnum	Verdun	Verdun	49.16	5.38
+gaul	roa-fcm	Vesontio	Vesontiōnem	Besançon	Besançon	47.23	6.03
+gaul	roa-brg	Divio	Diviōnem	Dijon	Dijon	47.32	5.04
+gaul	roa-brg	Augustodunum	Augustodūnum	Autun	Autun	46.95	4.30
+gaul	roa-brg	Cabillonum	Cabillōnem	Chalon-sur-Saône	Chalon-sur-Saône	46.78	4.85
+gaul	roa-brg	Matisco	Matiscōnem	Mâcon	Mâcon	46.31	4.83
+gaul	roa-brg	Alesia	Alesia	Alise-Sainte-Reine	Alise-Sainte-Reine	47.54	4.49
+gaul	fr	Nevirnum	Nivernīs	Nevers	Nevers	46.99	3.16
+gaul	frp	Lugdunum	Lugdūnum	Lyon	Lyon	45.76	4.82
+gaul	frp	Vienna	Vienna	Vienne (Isère)	Vienne (Isère)	45.53	4.87
+gaul	frp	Genava	Genāva	Geneva	Genève	46.20	6.15
+gaul	frp	Gratianopolis	Grātiānopolis	Grenoble	Grenoble	45.19	5.72
+gaul	frp	Aventicum	Aventicum	Avenches	Avenches	46.88	7.04
+gaul	frp	Lousonna	Lausanna	Lausanne	Lausanne	46.52	6.63
+gaul	frp	Octodurus	Octodūrum	Martigny	Martigny	46.10	7.07
+gaul	frp	Sedunum	Sedūnum	Sion	Sion	46.23	7.36
+gaul	frp	Augusta Praetoria	Augusta	Aosta	Aoste	45.74	7.32
+gaul	frp	Forum Segusiavorum	Forum	Feurs	Feurs	45.74	4.23
+gaul	roa-poi	Limonum	Pictāvīs	Poitiers	Poitiers	46.58	0.35
+gaul	roa-poi	Mediolanum Santonum	Santonīs	Saintes	Saintes	45.74	-0.63
+gaul	fr	Argentomagus	Argentomagum	Argenton-sur-Creuse	Argenton-sur-Creuse	46.59	1.52
+gaul	oc-lim	Augustoritum	Lemovīcīs	Limoges	Limoges	45.83	1.26
+gaul	oc-auv	Augustonemetum	Arvernīs	Clermont-Ferrand	Clermont-Ferrand	45.78	3.08
+gaul	oc-auv	Anicium	Anicium	Le Puy-en-Velay	Le Puy-en-Velay	45.04	3.88
+gaul	oc-lim	Vesunna	Petrocoriīs	Périgueux	Périgueux	45.18	0.72
+gaul	oc	Divona	Cadurcīs	Cahors	Cahors	44.45	1.44
+gaul	oc	Segodunum	Rutēnīs	Rodez	Rodez	44.35	2.57
+gaul	oc-gas	Aginnum	Aginnum	Agen	Agen	44.20	0.62
+gaul	oc-gas	Burdigala	Burdigala	Bordeaux	Bordeaux	44.84	-0.58
+gaul	oc-gas	Aquae Tarbellicae	Aquīs	Dax	Dax	43.71	-1.05
+gaul	oc-gas	Elimberrum	Auscīs	Auch	Auch	43.65	0.59
+gaul	oc-gas	Lugdunum Convenarum	Convenīs	Saint-Bertrand-de-Comminges	Saint-Bertrand-de-Comminges	43.03	0.57
+gaul	oc-gas	Lapurdum	Lapurdum	Bayonne	Bayonne	43.49	-1.47
+gaul	oc-lan	Tolosa	Tolōsa	Toulouse	Toulouse	43.60	1.44
+gaul	oc-lan	Carcaso	Carcasōna	Carcassonne	Carcassonne	43.21	2.36
+gaul	oc-lan	Narbo	Narbōnem	Narbonne	Narbonne	43.18	3.00
+gaul	oc-lan	Baeterrae	Biterrīs	Béziers	Béziers	43.34	3.22
+gaul	oc-lan	Nemausus	Nemausum	Nîmes	Nîmes	43.84	4.36
+gaul	oc-pro	Arelate	Arelātem	Arles	Arles	43.68	4.62
+gaul	oc-pro	Avennio	Avenniōnem	Avignon	Avignon	43.95	4.81
+gaul	oc-pro	Massilia	Massilia	Marseille	Marseille	43.30	5.37
+gaul	oc-pro	Aquae Sextiae	Aquīs	Aix-en-Provence	Aix-en-Provence	43.53	5.45
+gaul	oc-pro	Forum Iulii	Forum Jūliī	Fréjus	Fréjus	43.43	6.74
+gaul	oc-pro	Nicaea	Nīcaea	Nice	Nice	43.70	7.27
+gaul	oc-pro	Dinia	Dīnia	Digne	Digne	44.09	6.24
+gaul	oc-viv	Vapincum	Vapincum	Gap	Gap	44.56	6.08
+gaul	oc-viv	Brigantium	Brigantiōnem	Briançon	Briançon	44.90	6.64
+gaul	oc-viv	Valentia	Valentia	Valence	Valence	44.93	4.89
+gaul	oc-pro	Arausio	Arausiōnem	Orange	Orange	44.14	4.81
+gaul	oc-viv	Alba Helviorum	Alba	Alba-la-Romaine	Alba-la-Romaine	44.56	4.60
+moselle	-	Augusta Treverorum	Trēverīs	Trier	Trèves	49.75	6.64
+rhine	-	Colonia Agrippina	Colōnia	Cologne	Cologne	50.94	6.96
+rhine	-	Mogontiacum	Mogontiācum	Mainz	Mayence	50.00	8.27
+rhine	-	Argentorate	Argentorātum	Strasbourg	Strasbourg	48.58	7.75
+rhine	-	Borbetomagus	Vormatia	Worms	Worms	49.63	8.36
+moselle	-	Confluentes	Cōnfluentīs	Koblenz	Coblence	50.36	7.60
+rhine	-	Bonna	Bonna	Bonn	Bonn	50.73	7.10
+rhine	-	Noviomagus Batavorum	Noviomagum	Nijmegen	Nimègue	51.85	5.86
+rhine	-	Traiectum	Trāiectum	Utrecht	Utrecht	52.09	5.12
+rhine	-	Colonia Ulpia Traiana	Trāiāna	Xanten	Xanten	51.66	6.45
+rhine	-	Atuatuca Tungrorum	Tungrīs	Tongeren	Tongres	50.78	5.47
+moselle	-	Orolaunum	Orolaunum	Arlon	Arlon	49.68	5.81
+rhine	-	Nida	Nida	Frankfurt	Francfort	50.16	8.64
+alemannia	-	Basilia	Basilīa	Basel	Bâle	47.56	7.59
+alemannia	-	Salodurum	Salodūrum	Solothurn	Soleure	47.21	7.54
+alemannia	-	Vindonissa	Vindonissa	Windisch	Windisch	47.48	8.22
+alemannia	-	Turicum	Turīcum	Zurich	Zurich	47.37	8.54
+decumates	-	Arae Flaviae	Flāviīs	Rottweil	Rottweil	48.17	8.63
+decumates	-	Sumelocenna	Sumelocenna	Rottenburg	Rottenburg	48.48	8.93
+iberia	es	Caesaraugusta	Caesaraugusta	Zaragoza	Saragosse	41.65	-0.88
+iberia	an	Osca	Osca	Huesca	Huesca	42.14	-0.41
+iberia	es	Pompaelo	Pompaelōnem	Pamplona	Pampelune	42.82	-1.64
+iberia	es	Calagurris	Calagurris	Calahorra	Calahorra	42.30	-1.96
+iberia	es	Turiaso	Turiasōnem	Tarazona	Tarazona	41.90	-1.73
+iberia	es	Numantia	Numantia	Numancia	Numance	41.81	-2.44
+iberia	es	Clunia	Clūnia	Coruña del Conde	Coruña del Conde	41.78	-3.37
+iberia	es	Uxama	Uxama	Osma	Osma	41.57	-3.08
+iberia	es	Virovesca	Virovesca	Briviesca	Briviesca	42.55	-3.32
+iberia	es	Iuliobriga	Jūliobriga	Retortillo (Reinosa)	Retortillo (Reinosa)	42.99	-4.11
+iberia	es	Flaviobriga	Flāviobriga	Castro Urdiales	Castro Urdiales	43.38	-3.22
+iberia	es	Pallantia	Pallantia	Palencia	Palencia	42.01	-4.53
+iberia	es	Septimanca	Septimancās	Simancas	Simancas	41.59	-4.83
+iberia	es	Segovia	Segovia	Segovia	Ségovie	40.95	-4.12
+iberia	es	Cauca	Cauca	Coca	Coca	41.21	-4.52
+iberia	es	Abela	Abila	Ávila	Avila	40.66	-4.70
+iberia	roa-leo	Salmantica	Salmantica	Salamanca	Salamanque	40.96	-5.66
+iberia	roa-leo	Legio	Legiōnem	León	León	42.60	-5.57
+iberia	roa-leo	Asturica Augusta	Asturica	Astorga	Astorga	42.46	-6.06
+iberia	ast	Lucus Asturum	Lūcum	Lugones	Lugones	43.40	-5.81
+iberia	ast	Gigia	Gigia	Gijón	Gijón	43.54	-5.66
+iberia	es	Segontia	Segontia	Sigüenza	Sigüenza	41.07	-2.64
+iberia	es	Bilbilis	Bilbilis	Calatayud	Calatayud	41.38	-1.60
+iberia	es	Complutum	Complūtum	Alcalá de Henares	Alcalá de Henares	40.48	-3.39
+iberia	es	Segobriga	Segobriga	Saelices	Saelices	39.89	-2.81
+iberia	ca	Barcino	Barcinōna	Barcelona	Barcelone	41.38	2.18
+iberia	ca	Tarraco	Tarracōna	Tarragona	Tarragone	41.12	1.26
+iberia	ca	Gerunda	Gerunda	Girona	Gérone	41.98	2.82
+iberia	ca	Ilerda	Ilerda	Lleida	Lleida	41.62	0.62
+iberia	ca	Dertosa	Dertōsa	Tortosa	Tortosa	40.81	0.52
+iberia	ca	Emporiae	Emporiās	Empúries	Empúries	42.13	3.12
+iberia	ca	Auso	Ausōna	Vic	Vic	41.93	2.25
+iberia	ca	Urgellum	Urgellum	La Seu d’Urgell	La Seu d’Urgell	42.36	1.46
+iberia	ca	Ruscino	Rusciliōnem	Perpignan	Perpignan	42.71	2.95
+iberia	gl	Lucus Augusti	Lūcum	Lugo	Lugo	43.01	-7.56
+iberia	gl	Tude	Tūde	Tui	Tui	42.05	-8.64
+iberia	gl	Brigantium	Brigantium	A Coruña	La Corogne	43.37	-8.40
+iberia	gl	Iria Flavia	Īria	Padrón	Padrón	42.74	-8.66
+iberia	gl	Auriense	Auriēnse	Ourense	Ourense	42.34	-7.86
+iberia	pt	Bracara Augusta	Bracara	Braga	Braga	41.55	-8.43
+iberia	pt	Aquae Flaviae	Flāviīs	Chaves	Chaves	41.74	-7.47
+iberia	pt	Portus Cale	Portum Cale	Porto	Porto	41.15	-8.61
+iberia	pt	Lamecum	Lamēcum	Lamego	Lamego	41.10	-7.81
+iberia	mwl	Brigantia	Brigantia	Bragança	Bragance	41.81	-6.76
+iberia	pt	Conimbriga	Conimbriga	Coimbra	Coïmbre	40.21	-8.43
+iberia	pt	Igaeditania	Egitānia	Idanha-a-Velha	Idanha-a-Velha	39.99	-7.15
+andalus	pt	Scallabis	Scallabis	Santarém	Santarém	39.23	-8.68
+andalus	pt	Olisipo	Olisipōna	Lisbon	Lisbonne	38.71	-9.14
+andalus	pt	Ebora	Ebora	Évora	Évora	38.57	-7.91
+andalus	pt	Pax Iulia	Pācem	Beja	Beja	38.02	-7.86
+andalus	pt	Ossonoba	Ossonoba	Faro	Faro	37.02	-7.94
+andalus	pt	Myrtilis	Myrtilis	Mértola	Mértola	37.64	-7.66
+andalus	es	Augusta Emerita	Ēmerita	Mérida	Mérida	38.92	-6.34
+andalus	ext	Norba	Norba	Cáceres	Cáceres	39.47	-6.37
+andalus	ext	Caurium	Caurium	Coria	Coria	39.98	-6.54
+andalus	ext	Metellinum	Metellīnum	Medellín	Medellín	38.96	-5.95
+andalus	es	Toletum	Tolētum	Toledo	Tolède	39.86	-4.03
+andalus	es	Corduba	Corduba	Córdoba	Cordoue	37.88	-4.78
+andalus	es	Hispalis	Hispalis	Seville	Séville	37.39	-5.99
+andalus	es	Gades	Gādīs	Cádiz	Cadix	36.53	-6.29
+andalus	es	Astigi	Astigī	Écija	Écija	37.54	-5.08
+andalus	es	Malaca	Malaca	Málaga	Malaga	36.72	-4.42
+andalus	es	Iliberri	Iliberrī	Granada	Grenade	37.18	-3.60
+andalus	es	Aurgi	Aurgī	Jaén	Jaén	37.77	-3.79
+andalus	es	Acci	Accīs	Guadix	Guadix	37.30	-3.14
+andalus	es	Abdera	Abdera	Adra	Adra	36.75	-3.02
+andalus	es	Eliocroca	Eliocroca	Lorca	Lorca	37.67	-1.70
+andalus	es	Carthago Nova	Carthāginem	Cartagena	Carthagène	37.60	-0.99
+andalus	ca	Ilici	Ilicī	Elche	Elche	38.24	-0.70
+andalus	ca	Lucentum	Lūcentum	Alicante	Alicante	38.35	-0.45
+andalus	ca	Saetabis	Saetabis	Xàtiva	Xàtiva	38.99	-0.52
+andalus	ca	Valentia	Valentia	Valencia	Valence (Espagne)	39.47	-0.38
+andalus	ca	Saguntum	Saguntum	Sagunto	Sagonte	39.68	-0.28
+andalus	ca	Dianium	Diānium	Dénia	Dénia	38.84	0.11
+andalus	ca	Ebusus	Ebusum	Ibiza	Ibiza	38.91	1.43
+andalus	ca	Palma	Palma	Palma	Palma	39.57	2.65
+andalus	ca	Mago	Magōnem	Mahón	Mahon	39.89	4.27
+basque	-	Oiasso	Oiassōnem	Irun	Irun	43.34	-1.79
+italy	it	Roma	Rōma	Rome	Rome	41.89	12.49
+italy	it	Ostia	Ōstia	Ostia	Ostie	41.75	12.29
+italy	it	Florentia	Flōrentia	Florence	Florence	43.77	11.25
+italy	it	Pisae	Pīsae	Pisa	Pise	43.72	10.40
+italy	it	Luca	Lūca	Lucca	Lucques	43.84	10.50
+italy	it	Arretium	Arrētium	Arezzo	Arezzo	43.46	11.88
+italy	it	Clusium	Clūsium	Chiusi	Chiusi	43.02	11.95
+italy	it	Volaterrae	Volaterrae	Volterra	Volterra	43.40	10.86
+italy	it	Cortona	Cortōna	Cortona	Cortone	43.28	11.99
+italy	it	Pistoriae	Pistōria	Pistoia	Pistoia	43.93	10.92
+italy	it	Sena Iulia	Sēna	Siena	Sienne	43.32	11.33
+italy	it	Populonia	Populōnia	Populonia	Populonia	42.99	10.49
+italy	it	Rusellae	Rusellae	Roselle	Roselle	42.83	11.16
+italy	it	Perusia	Perusia	Perugia	Pérouse	43.11	12.39
+italy	it	Asisium	Asīsium	Assisi	Assise	43.07	12.61
+italy	it	Iguvium	Iguvium	Gubbio	Gubbio	43.35	12.58
+italy	it	Spoletium	Spōlētium	Spoleto	Spolète	42.74	12.74
+italy	it	Interamna Nahars	Interamna	Terni	Terni	42.56	12.64
+italy	it	Reate	Reāte	Rieti	Rieti	42.40	12.86
+italy	it	Asculum	Asculum	Ascoli Piceno	Ascoli Piceno	42.85	13.58
+italy	it	Firmum	Firmum	Fermo	Fermo	43.16	13.72
+italy	it	Fanum Fortunae	Fānum	Fano	Fano	43.84	13.02
+italy	it	Pisaurum	Pisaurum	Pesaro	Pesaro	43.91	12.91
+italy	it	Volsinii	Volsiniī	Bolsena	Bolsena	42.65	11.99
+italy	it	Tarquinii	Tarquiniīs	Tarquinia	Tarquinia	42.26	11.80
+italy	it	Tibur	Tībur	Tivoli	Tivoli	41.96	12.80
+italy	it	Praeneste	Praeneste	Palestrina	Palestrina	41.84	12.89
+italy	it	Antium	Antium	Anzio	Anzio	41.46	12.63
+italy	it	Tarracina	Tarracīna	Terracina	Terracina	41.29	13.25
+italy	it	Frusino	Frusinōnem	Frosinone	Frosinone	41.64	13.35
+italy	nap	Fundi	Fundīs	Fondi	Fondi	41.36	13.43
+italy	nap	Caieta	Cajēta	Gaeta	Gaète	41.21	13.59
+italy	nap	Aquinum	Aquīnum	Aquino	Aquino	41.49	13.70
+italy	nap	Teate	Teāte	Chieti	Chieti	42.35	14.17
+italy	nap	Sulmo	Sulmōnem	Sulmona	Sulmona	42.05	13.93
+italy	nap	Interamnia	Interamnia	Teramo	Teramo	42.66	13.70
+italy	nap	Aesernia	Aesernia	Isernia	Isernia	41.59	14.23
+italy	nap	Larinum	Larīnum	Larino	Larino	41.81	14.92
+italy	nap	Capua	Capua	Capua	Capoue	41.09	14.25
+italy	nap	Neapolis	Neāpolis	Naples	Naples	40.85	14.26
+italy	nap	Puteoli	Puteolīs	Pozzuoli	Pouzzoles	40.83	14.12
+italy	nap	Pompeii	Pompejīs	Pompeii	Pompéi	40.75	14.49
+italy	nap	Surrentum	Surrentum	Sorrento	Sorrente	40.63	14.38
+italy	nap	Nola	Nōla	Nola	Nola	40.93	14.53
+italy	nap	Salernum	Salernum	Salerno	Salerne	40.68	14.76
+italy	nap	Paestum	Paestum	Paestum	Paestum	40.42	15.00
+italy	nap	Beneventum	Beneventum	Benevento	Bénévent	41.13	14.78
+italy	nap	Abellinum	Abellīnum	Avellino	Avellino	40.92	14.83
+italy	nap	Potentia	Potentia	Potenza	Potenza	40.64	15.80
+italy	nap	Venusia	Venusia	Venosa	Venosa	40.96	15.82
+italy	nap	Grumentum	Grūmentum	Grumento	Grumento	40.29	15.91
+italy	nap	Metapontum	Metapontum	Metaponto	Métaponte	40.38	16.82
+italy	nap	Luceria	Lūceria	Lucera	Lucera	41.51	15.34
+italy	nap	Sipontum	Sīpontum	Siponto	Siponto	41.61	15.89
+italy	nap	Canusium	Canusium	Canosa	Canosa	41.22	16.07
+italy	nap	Barium	Barium	Bari	Bari	41.13	16.87
+italy	roa-tar	Tarentum	Tarentum	Taranto	Tarente	40.47	17.24
+italy	nap	Consentia	Consentia	Cosenza	Cosenza	39.29	16.25
+italy	scn	Brundisium	Brundisium	Brindisi	Brindisi	40.64	17.94
+italy	scn	Lupiae	Lupiae	Lecce	Lecce	40.35	18.17
+italy	scn	Hydruntum	Hydruntum	Otranto	Otrante	40.15	18.49
+italy	scn	Croto	Crotōnem	Crotone	Crotone	39.08	17.13
+italy	scn	Vibo	Vībōnem	Vibo Valentia	Vibo Valentia	38.68	16.10
+italy	scn	Locri	Locrīs	Locri	Locres	38.21	16.24
+italy	scn	Regium	Rēgium	Reggio Calabria	Reggio Calabria	38.11	15.64
+italy	scn	Messana	Messāna	Messina	Messine	38.19	15.56
+italy	scn	Tauromenium	Tauromenium	Taormina	Taormine	37.85	15.29
+italy	scn	Catina	Catina	Catania	Catane	37.50	15.09
+italy	scn	Syracusae	Syrācūsae	Syracuse	Syracuse	37.06	15.29
+italy	scn	Gela	Gela	Gela	Gela	37.07	14.25
+italy	scn	Henna	Henna	Enna	Enna	37.57	14.28
+italy	scn	Agrigentum	Agrigentum	Agrigento	Agrigente	37.29	13.59
+italy	scn	Thermae Himeraeae	Thermīs	Termini Imerese	Termini Imerese	37.98	13.70
+italy	scn	Panormus	Panormus	Palermo	Palerme	38.12	13.36
+italy	scn	Drepanum	Drepanum	Trapani	Trapani	38.02	12.51
+italy	scn	Lilybaeum	Lilybaeum	Marsala	Marsala	37.80	12.43
+italy	co	Aleria	Aleria	Aléria	Aléria	42.10	9.51
+italy	co	Mariana	Mariāna	Mariana	Mariana	42.54	9.49
+italy	co	Adiacium	Adiacium	Ajaccio	Ajaccio	41.92	8.74
+italy	sc-sro	Carales	Caralīs	Cagliari	Cagliari	39.22	9.11
+italy	sc-sro	Sulci	Sulcīs	Sant’Antioco	Sant’Antioco	39.07	8.45
+italy	sc-sro	Tharrus	Tharrōs	Tharros	Tharros	39.87	8.44
+italy	sc-src	Forum Traiani	Forum Trāiānī	Fordongianus	Fordongianus	40.00	8.81
+italy	sc-src	Bosa	Bosa	Bosa	Bosa	40.30	8.50
+italy	sc-src	Turris Libisonis	Turrem	Porto Torres	Porto Torres	40.84	8.40
+italy	sc-src	Olbia	Olbia	Olbia	Olbia	40.92	9.50
+italy	egl	Bononia	Bonōnia	Bologna	Bologne	44.49	11.34
+italy	egl	Mutina	Mutina	Modena	Modène	44.65	10.93
+italy	egl	Regium Lepidum	Rēgium	Reggio Emilia	Reggio Emilia	44.70	10.63
+italy	egl	Parma	Parma	Parma	Parme	44.80	10.33
+italy	egl	Placentia	Placentia	Piacenza	Plaisance	45.05	9.70
+italy	rgn	Faventia	Faventia	Faenza	Faenza	44.29	11.88
+italy	rgn	Ravenna	Ravenna	Ravenna	Ravenne	44.42	12.20
+italy	rgn	Ariminum	Arīminum	Rimini	Rimini	44.06	12.57
+italy	lij	Genua	Genua	Genoa	Gênes	44.41	8.93
+italy	lij	Savo	Savōna	Savona	Savone	44.31	8.48
+italy	lij	Albingaunum	Albingaunum	Albenga	Albenga	44.05	8.21
+italy	lij	Albintimilium	Albintimilium	Ventimiglia	Vintimille	43.80	7.61
+italy	lij	Luna	Lūna	Luni	Luni	44.06	10.02
+italy	pms	Augusta Taurinorum	Taurīnīs	Turin	Turin	45.07	7.69
+italy	pms	Eporedia	Eporedia	Ivrea	Ivrée	45.47	7.88
+italy	pms	Segusio	Segūsia	Susa	Suse	45.14	7.05
+italy	pms	Hasta	Asta	Asti	Asti	44.90	8.21
+italy	pms	Alba Pompeia	Alba	Alba	Alba	44.70	8.03
+italy	pms	Dertona	Dertōna	Tortona	Tortone	44.90	8.86
+italy	pms	Vercellae	Vercellīs	Vercelli	Verceil	45.32	8.43
+italy	lmo	Novaria	Novāria	Novara	Novare	45.45	8.62
+italy	lmo	Mediolanum	Mediolānum	Milan	Milan	45.46	9.19
+italy	lmo	Comum	Cōmum	Como	Côme	45.81	9.08
+italy	lmo	Bergomum	Bergomum	Bergamo	Bergame	45.69	9.67
+italy	lmo	Brixia	Brixia	Brescia	Brescia	45.54	10.22
+italy	lmo	Cremona	Cremōna	Cremona	Crémone	45.13	10.02
+italy	lmo	Ticinum	Pāpia	Pavia	Pavie	45.19	9.16
+italy	lmo	Mantua	Mantua	Mantua	Mantoue	45.16	10.79
+italy	vec	Verona	Verōna	Verona	Vérone	45.44	10.99
+italy	vec	Vicetia	Vīcentia	Vicenza	Vicence	45.55	11.55
+italy	vec	Patavium	Patavium	Padua	Padoue	45.41	11.88
+italy	vec	Venetia	Venetia	Venice	Venise	45.44	12.34
+italy	vec	Tarvisium	Tarvīsium	Treviso	Trévise	45.67	12.24
+italy	vec	Feltria	Feltria	Feltre	Feltre	46.02	11.91
+italy	vec	Bellunum	Bellūnum	Belluno	Bellune	46.14	12.22
+italy	vec	Tridentum	Tridentum	Trento	Trente	46.07	11.12
+italy	fur	Aquileia	Aquileia	Aquileia	Aquilée	45.77	13.37
+italy	fur	Forum Iulii	Forum Jūliī	Cividale del Friuli	Cividale del Friuli	46.09	13.43
+italy	fur	Iulium Carnicum	Jūlium	Zuglio	Zuglio	46.46	13.02
+italy	vec	Tergeste	Tergeste	Trieste	Trieste	45.65	13.77
+italy	ist	Parentium	Parentium	Poreč	Poreč	45.23	13.59
+italy	ist	Pola	Pola	Pula	Pula	44.87	13.85
+alps	lld	Bauzanum	Bauzānum	Bolzano	Bolzano	46.50	11.35
+alps	lld	Sabiona	Sabiōna	Säben	Säben	46.64	11.57
+alps	rm	Curia	Cūria	Chur	Coire	46.85	9.53
+raetia	-	Brigantium	Brigantium	Bregenz	Bregenz	47.50	9.75
+raetia	-	Cambodunum	Cambodūnum	Kempten	Kempten	47.73	10.32
+raetia	-	Augusta Vindelicum	Augusta	Augsburg	Augsbourg	48.37	10.90
+raetia	-	Castra Regina	Rēgīna	Regensburg	Ratisbonne	49.02	12.10
+raetia	-	Veldidena	Veldidēna	Innsbruck	Innsbruck	47.26	11.39
+noricum	-	Batavis	Batavīs	Passau	Passau	48.57	13.46
+noricum	-	Iuvavum	Juvāvum	Salzburg	Salzbourg	47.80	13.04
+noricum	-	Lauriacum	Lauriācum	Enns	Enns	48.22	14.48
+noricum	-	Ovilava	Ovilava	Wels	Wels	48.16	14.03
+noricum	-	Teurnia	Teurnia	Spittal an der Drau	Spittal an der Drau	46.82	13.46
+noricum	-	Virunum	Virūnum	Maria Saal	Maria Saal	46.70	14.37
+noricum	-	Solva	Solva	Leibnitz	Leibnitz	46.77	15.57
+noricum	-	Celeia	Celeia	Celje	Celje	46.23	15.26
+pannonia	-	Emona	Emōna	Ljubljana	Ljubljana	46.05	14.51
+pannonia	-	Poetovio	Poetoviōnem	Ptuj	Ptuj	46.42	15.87
+pannonia	-	Vindobona	Vindobona	Vienna	Vienne (Autriche)	48.21	16.37
+pannonia	-	Carnuntum	Carnuntum	Petronell	Petronell	48.11	16.86
+pannonia	-	Scarbantia	Scarbantia	Sopron	Sopron	47.69	16.59
+pannonia	-	Savaria	Savāria	Szombathely	Szombathely	47.23	16.62
+pannonia	-	Brigetio	Brigetiōnem	Komárom	Komárom	47.74	18.16
+pannonia	-	Aquincum	Aquincum	Budapest	Budapest	47.56	19.05
+pannonia	-	Valcum	Valcum	Keszthely	Keszthely	46.71	17.24
+pannonia	-	Sopianae	Sopiānīs	Pécs	Pécs	46.07	18.23
+pannonia	-	Siscia	Siscia	Sisak	Sisak	45.48	16.37
+pannonia	-	Mursa	Mursa	Osijek	Osijek	45.56	18.68
+pannonia	-	Cibalae	Cibalīs	Vinkovci	Vinkovci	45.29	18.80
+pannonia	-	Sirmium	Sirmium	Sremska Mitrovica	Sremska Mitrovica	44.97	19.61
+veglia	dlm	Curicum	Curicum	Krk	Krk	45.03	14.58
+veglia	dlm	Senia	Senia	Senj	Senj	44.99	14.90
+dalmatia	dlm	Iader	Jadera	Zadar	Zadar	44.12	15.22
+dalmatia	dlm	Scardona	Scardōna	Skradin	Skradin	43.82	15.92
+dalmatia	dlm	Spalatum	Spalātum	Split	Split	43.51	16.44
+dalmatia	dlm	Narona	Narōna	Vid (Metković)	Vid (Metković)	43.08	17.63
+dalmatia	dlm	Ragusium	Ragusium	Dubrovnik	Dubrovnik	42.65	18.09
+dalmatia	dlm	Decatera	Decatera	Kotor	Kotor	42.42	18.77
+moesia	-	Bistua Nova	Bistua	Bugojno	Bugojno	44.05	17.45
+moesia	-	Domavium	Domavium	Srebrenica	Srebrenica	44.21	19.34
+moesia	-	Doclea	Doclēa	Podgorica	Podgorica	42.47	19.27
+albania	-	Scodra	Scodra	Shkodër	Shkodër	42.05	19.49
+albania	-	Lissus	Lissum	Lezhë	Lezhë	41.78	19.64
+albania	-	Dyrrachium	Dyrrachium	Durrës	Durrës	41.32	19.45
+albania	-	Scampa	Scampa	Elbasan	Elbasan	41.11	20.08
+moesia	-	Scupi	Scupīs	Skopje	Skopje	42.02	21.39
+moesia	-	Ulpiana	Ulpiāna	Gračanica	Gračanica	42.60	21.18
+moesia	-	Naissus	Naissum	Niš	Niš	43.32	21.89
+moesia	-	Singidunum	Singidūnum	Belgrade	Belgrade	44.82	20.45
+moesia	-	Viminacium	Viminācium	Kostolac	Kostolac	44.74	21.22
+moesia	-	Ratiaria	Ratiāria	Archar	Archar	43.82	22.90
+moesia	-	Montana	Montāna	Montana	Montana	43.41	23.23
+moesia	-	Serdica	Serdica	Sofia	Sofia	42.70	23.32
+moesia	-	Oescus	Oescum	Gigen	Gigen	43.71	24.47
+moesia	-	Novae	Novīs	Svishtov	Svishtov	43.61	25.39
+moesia	-	Durostorum	Durostorum	Silistra	Silistra	44.12	27.26
+macedonia	rup	Heraclea Lyncestis	Hēraclēa	Bitola	Bitola	41.01	21.34
+macedonia	rup	Stobi	Stobīs	Gradsko	Gradsko	41.55	21.97
+dacia	ro	Drobeta	Drobēta	Drobeta-Turnu Severin	Drobeta-Turnu Severin	44.62	22.65
+dacia	ro	Tibiscum	Tibiscum	Caransebeș	Caransebeș	45.48	22.19
+dacia	ro	Sarmizegetusa	Sarmizegetūsa	Sarmizegetusa	Sarmizegetusa	45.51	22.79
+dacia	ro	Apulum	Apulum	Alba Iulia	Alba Iulia	46.07	23.57
+dacia	ro	Napoca	Napoca	Cluj-Napoca	Cluj-Napoca	46.77	23.59
+dacia	ro	Porolissum	Porolissum	Moigrad	Moigrad	47.18	23.16
+dacia	ro	Romula	Rōmula	Reșca	Reșca	44.17	24.39
+dacia	ro	Tropaeum Traiani	Tropaeum	Adamclisi	Adamclisi	44.09	27.94
+dacia	ro	Tomi	Tomīs	Constanța	Constanța	44.17	28.66
+dacia	ro	Histria	Histria	Istria	Istria	44.55	28.77
+dacia	ro	Troesmis	Troesmīs	Turcoaia	Turcoaia	45.14	28.20
+africa	-	Carthago	Carthāginem	Carthage	Carthage	36.85	10.32
+africa	-	Utica	Utica	Utica	Utique	37.06	10.06
+africa	-	Hippo Diarrhytus	Hippōnem	Bizerte	Bizerte	37.28	9.87
+africa	-	Neapolis	Neāpolis	Nabeul	Nabeul	36.45	10.73
+africa	-	Clupea	Clupea	Kelibia	Kelibia	36.85	11.10
+africa	-	Hadrumetum	Hadrūmētum	Sousse	Sousse	35.82	10.64
+africa	-	Thysdrus	Thysdrum	El Djem	El Djem	35.30	10.71
+africa	-	Thaenae	Thaenīs	Thyna	Thyna	34.65	10.68
+africa	-	Tacapae	Tacapīs	Gabès	Gabès	33.88	10.10
+africa	-	Girba	Girba	Djerba	Djerba	33.69	10.92
+africa	-	Capsa	Capsa	Gafsa	Gafsa	34.42	8.79
+africa	-	Thabraca	Thabraca	Tabarka	Tabarka	36.96	8.75
+africa	-	Bulla Regia	Bulla	Bulla Regia	Bulla Regia	36.56	8.75
+africa	-	Sicca Veneria	Sicca	El Kef	Le Kef	36.18	8.71
+africa	-	Thugga	Thugga	Dougga	Dougga	36.42	9.22
+africa	-	Mactaris	Mactaris	Maktar	Maktar	35.85	9.21
+africa	-	Sufetula	Sufetula	Sbeitla	Sbeitla	35.24	9.12
+africa	-	Ammaedara	Ammaedara	Haïdra	Haïdra	35.57	8.46
+africa	-	Theveste	Theveste	Tébessa	Tébessa	35.38	8.10
+africa	-	Thagaste	Thagaste	Souk Ahras	Souk Ahras	36.29	7.95
+africa	-	Madauros	Madaurīs	M’Daourouch	M’Daourouch	36.08	7.90
+africa	-	Hippo Regius	Hippōnem	Annaba	Annaba	36.88	7.75
+africa	-	Calama	Calama	Guelma	Guelma	36.47	7.43
+africa	-	Constantina	Cōnstantīna	Constantine	Constantine	36.37	6.61
+africa	-	Milev	Mīlev	Mila	Mila	36.45	6.27
+africa	-	Rusicade	Rusicāde	Skikda	Skikda	36.88	6.90
+africa	-	Igilgili	Igilgilī	Jijel	Jijel	36.82	5.77
+africa	-	Cuicul	Cuicul	Djemila	Djemila	36.32	5.74
+africa	-	Sitifis	Sitifis	Sétif	Sétif	36.20	5.41
+africa	-	Thamugadi	Thamugadī	Timgad	Timgad	35.49	6.47
+africa	-	Lambaesis	Lambaesis	Tazoult	Tazoult	35.49	6.25
+africa	-	Mascula	Mascula	Khenchela	Khenchela	35.43	7.15
+africa	-	Vescera	Vescera	Biskra	Biskra	34.85	5.73
+africa	-	Sabratha	Sabratha	Sabratha	Sabratha	32.80	12.48
+africa	-	Oea	Oea	Tripoli	Tripoli	32.90	13.18
+africa	-	Leptis Magna	Leptis	Khoms (Leptis Magna)	Khoms (Leptis Magna)	32.64	14.29
+africa	-	Cydamus	Cydamum	Ghadames	Ghadamès	30.13	9.50
+mauretania	-	Saldae	Saldīs	Béjaïa	Béjaïa	36.74	5.06
+mauretania	-	Auzia	Auzia	Sour El-Ghozlane	Sour El-Ghozlane	36.15	3.69
+mauretania	-	Icosium	Icosium	Algiers	Alger	36.77	3.05
+mauretania	-	Tipasa	Tipasa	Tipaza	Tipaza	36.59	2.44
+mauretania	-	Caesarea	Caesarēa	Cherchell	Cherchell	36.61	2.19
+mauretania	-	Cartennae	Cartennīs	Ténès	Ténès	36.51	1.31
+mauretania	-	Castellum Tingitanum	Castellum	Chlef	Chlef	36.16	1.33
+mauretania	-	Tingartia	Tingartia	Tiaret	Tiaret	35.37	1.32
+mauretania	-	Regiae	Rēgiīs	Arbal	Arbal	35.46	-0.62
+mauretania	-	Pomaria	Pōmāria	Tlemcen	Tlemcen	34.88	-1.32
+mauretania	-	Rusaddir	Rusaddir	Melilla	Melilla	35.29	-2.93
+mauretania	-	Tingi	Tingī	Tangier	Tanger	35.79	-5.81
+mauretania	-	Septem	Septem	Ceuta	Ceuta	35.89	-5.31
+mauretania	-	Lixus	Lixum	Larache	Larache	35.20	-6.11
+mauretania	-	Volubilis	Volūbilis	Volubilis	Volubilis	34.07	-5.55
+mauretania	-	Sala	Sala	Rabat	Rabat	34.01	-6.82
+malta	-	Melita	Melita	Malta	Malte	35.89	14.40

@@ -1,0 +1,45 @@
+# Vulgo at home: two containers, on a computer in a house. Nothing opens a port to the internet: visitors come through the
+# Cloudflare tunnel of the "websites" repository, whose network the first one joins under the name "vulgo".
+name: vulgo
+services:
+  web:
+    image: node:24-alpine
+    command: node --max-old-space-size=300 server/serve.mjs 8080
+    working_dir: /vulgo
+    init: true
+    restart: unless-stopped
+    user: "${RUN_AS:-1000:1000}"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    environment: { HOST: 0.0.0.0, VOICE: "http://voice:8080", SHELF: /state/shelf, NODE_ENV: production }
+    volumes:
+      - ..:/vulgo:ro
+      - ${STATE:?folder of the readings and of the voice model}/shelf:/state/shelf
+    networks: { tunnel: { aliases: [vulgo] }, inside: {} }
+    ports: ["127.0.0.1:8180:8080"]
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8080/api/health"]
+      interval: 30s
+      timeout: 6s
+      retries: 3
+      start_period: 30s
+      start_interval: 2s
+    logging: { driver: json-file, options: { max-size: "5m", max-file: "2" } }
+    deploy: { resources: { limits: { memory: 500m } } }
+  # reads phonetic signs aloud; only the site can reach it, and it can reach nothing
+  voice:
+    image: "vulgo-voice:${VOICE_TAG:?built by host/update}"
+    init: true
+    restart: unless-stopped
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    environment: { THREADS: "4" }
+    volumes: ["${STATE:?folder of the readings and of the voice model}/model:/model:ro"]
+    networks: [inside]
+    logging: { driver: json-file, options: { max-size: "5m", max-file: "2" } }
+    deploy: { resources: { limits: { memory: 1200m, cpus: "4" } } }
+networks:
+  tunnel: { external: true, name: websites_edge }
+  inside: { internal: true }

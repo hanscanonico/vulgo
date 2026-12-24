@@ -1,0 +1,18 @@
+// The tale, told by a town: every word in the ink it has become, with its meaning under it.
+import { speak, nearest } from '../public/speech.mjs'; import { TALE } from '../public/tale.mjs'; import { letters } from '../public/sounds.mjs'; import { colour } from '../public/pigments.mjs'; import { slug } from '../public/slug.mjs'; import { TEXTS, PATHS, LOST } from './texts.mjs'; import { TONGUES } from './tongues.mjs'; import { esc } from './pages.mjs';
+export const LIVING = ['Rome', 'Naples', 'Seville', 'Lisbon', 'Barcelona', 'Paris', 'Toulouse', 'Constanța'];
+export const FIRST = 'York', DROP = '<svg viewBox="0 0 48 58" aria-hidden="true"><path class="drop" d="M24 1C29 14 46 24 46 38a22 19 0 0 1-44 0C2 24 19 14 24 1z"/><path class="go" d="M18 27v22l18-11z"/><path class="hold" d="M17 28h5v20h-5zM27 28h5v20h-5z"/></svg>';
+const DYES = new Map();
+/** the ink of a word in a town, dark enough to be read */
+const dyed = (pages, i, w) => { if (w.small || !w.from) return ''; const key = i + w.from; let c = DYES.get(key); if (!c) { if (DYES.size > 6000) DYES.clear(); const d = pages.atlas.word(w.from).dye(i, 2026); let k = 1.05, p = colour(d, k); while (p[0] * .299 + p[1] * .587 + p[2] * .114 > 92 && k < 2.4) p = colour(d, k += .08); DYES.set(key, c = p.join()); } return ` style="color:rgb(${c})"`; };
+export const words = (line, lang, ink = () => '') => line.words.map((w, i) => w.mark ? '' : `<span class="w${w.small ? ' small' : ''}${w.joined ? ' joined' : ''}"><i lang="la"${ink(w)}>${esc(letters(w.form))}${w.joined ? '’' : ''}${line.words[i + 1]?.mark ? `<span class="mark">${lang === 'fr' && /[?:]/.test(line.words[i + 1].mark) ? '\u00a0' : ''}${line.words[i + 1].mark}</span>` : ''}</i> <small>${esc(w[lang])}</small></span>`).join(' ');
+
+export function tale(pages, lang, t) {
+  const T = TEXTS[lang].tale, P = PATHS[lang], i = pages.towns.indexOf(t), name = t[lang], lost = t.last != null, others = lang === 'en' ? 'fr' : 'en', link = n => { const o = pages.towns.find(x => x.en === n); return `<li><a href="/${lang}/${P.tale}/${slug(o.en)}"${o === t ? ' aria-current="page"' : ''}>${esc(o[lang])}</a></li>`; };
+  const small = TONGUES[nearest(t, pages.atlas.varieties)]?.[lang === 'fr' ? 1 : 0], lines = TALE.map((l, n) => { const s = speak(l, t, pages.atlas.varieties); return `<li data-n="${n}"><button type="button" class="one" aria-label="${esc(T.line(n + 1))}">${DROP}</button><div><p class="line">${words(s, lang, w => dyed(pages, i, w))}</p><p class="free">${esc(s[lang])}</p></div></li>`; }).join('');
+  const main = `<main id="word" class="tale" data-town="${slug(t.en)}"><header><h1>${T.title}</h1><p class="lead">${lost ? T.lost(name) : T.living(name, TONGUES[t.now][lang === 'fr' ? 1 : 0])}</p><p class="aloud"><button type="button" class="hear" id="all">${T.listen}</button> <a href="/${lang}/${P.word}/ventus?town=${slug(t.en)}">${T.map(name)}</a></p><p class="note" id="said" role="status"></p></header>
+<ol class="lines">${lines}</ol>
+<aside><h2>${T.elsewhere}</h2><p class="note">${T.elsewhereNote}</p><ul class="places">${LOST.map(link).join('')}</ul><h2>${T.judge}</h2><p class="note">${T.judgeNote} <a href="/${lang}/${P.how}">${TEXTS[lang].nav.how}</a></p><ul class="places">${LIVING.map(link).join('')}</ul></aside>
+<section class="about"><h2>${T.why}</h2>${T.about(esc(small ?? '')).map(p => `<p>${p}</p>`).join('')}</section></main>`;
+  return pages.frame(lang, { title: T.page(name), about: T.short(name), path: `/${lang}/${P.tale}/${slug(t.en)}`, others: `/${others}/${PATHS[others].tale}/${slug(t.en)}`, main, cls: 'read', script: 'telling.mjs', texts: { stop: T.stop, listen: T.listen, away: T.away } });
+}

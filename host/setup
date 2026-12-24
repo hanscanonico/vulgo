@@ -1,0 +1,27 @@
+#!/bin/sh
+# Once per machine: the timer that keeps the site up to date, then the first start.
+set -eu
+here="$(cd "$(dirname "$0")" && pwd)"
+units="$HOME/.config/systemd/user"
+mkdir -p "$units"
+cat > "$units/vulgo.service" <<EOF
+[Unit]
+Description=Brings Vulgo up to date from GitHub
+[Service]
+Type=oneshot
+ExecStart=$here/update
+EOF
+cat > "$units/vulgo.timer" <<EOF
+[Unit]
+Description=Looks for a new version of Vulgo every two minutes
+[Timer]
+OnBootSec=1min
+OnUnitInactiveSec=2min
+[Install]
+WantedBy=timers.target
+EOF
+# the timers of a user stop when they log out, unless asked not to
+[ "$(loginctl show-user "$(id -un)" -p Linger --value)" = yes ] || loginctl enable-linger
+systemctl --user daemon-reload
+"$here/update" --now
+systemctl --user enable --now vulgo.timer

@@ -1,0 +1,50 @@
+// The pages, written by the server so that they can be read before anything runs.
+import fs from 'node:fs'; import { atlas } from '../public/atlas.mjs'; import { start } from '../public/latin.mjs'; import { letters } from '../public/sounds.mjs'; import { TONGUES, ORDER, real } from './tongues.mjs'; import { TEXTS, PATHS, LANGS, LOST, TRY } from './texts.mjs'; import { slug } from '../public/slug.mjs';
+const at = p => new URL('../' + p, import.meta.url), json = p => JSON.parse(fs.readFileSync(at(p)));
+export const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+/** *word* → a word cited in its own language */
+export const cite = s => esc(s).replace(/\*([^*]+)\*/g, '<i>$1</i>');
+const MAJOR = ['es', 'fr', 'it', 'pt', 'ro', 'ca', 'oc', 'gl', 'sc', 'scn', 'nap', 'fur'], POST = 'phc_yPb6aYFE3N7ngXitudWoKR3er9jUCUQUEJ7T7WRkzveW';
+
+export class Pages {
+  constructor({ base, version, lexicon }) {
+    Object.assign(this, { base, version, lexicon }); this.atlas = atlas(json('public/atlas.json')); this.towns = this.atlas.towns; this.known = new Map();
+    this.lost = LOST.map(n => { const i = this.towns.findIndex(t => t.en === n); if (i < 0) throw new Error('no town called ' + n); return i; });
+  }
+  a(f) { return `/a/${this.version}/${f}`; }
+  url(lang, key) { return `/${lang}/${PATHS[lang].word}/${key}`; }
+  /** How the lost towns would say a word today, by the rules. */
+  guesses(e) { let g = this.known.get(e.key); if (!g) { if (this.known.size > 600) this.known.clear(); const w = this.atlas.word(start(e.f, e.p === 'verb')); this.known.set(e.key, g = this.lost.map(i => letters(w.form(i, 2026)))); } return g; }
+  /** What the page needs to know of a word. */
+  data(e, lang) { return { key: e.key, form: e.f, word: e.w, means: e[lang] || e.en, verb: e.p === 'verb', made: !!e.made, F: e.F }; }
+
+  frame(lang, { title, about, path, others, main, cls = '', data = null, robots = '', script = '', texts = null }) {
+    const T = TEXTS[lang], o = lang === 'en' ? 'fr' : 'en', url = this.base + path;
+    return `<!doctype html>
+<html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>${esc(title)}</title><meta name="description" content="${esc(about)}">${robots ? `<meta name="robots" content="${robots}">` : ''}
+<link rel="canonical" href="${url}">${LANGS.map(l => `<link rel="alternate" hreflang="${l}" href="${this.base}${l === lang ? path : others}">`).join('')}<meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(about)}"><meta property="og:type" content="website"><meta property="og:url" content="${url}"><meta property="og:image" content="${this.base}/a/${this.version}/card-${lang}.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#eff2f2">
+<link rel="icon" href="${this.a('icon.svg')}" type="image/svg+xml"><link rel="preload" href="${this.a('type/junicode.woff2')}" as="font" type="font/woff2" crossorigin><link rel="preload" href="${this.a('type/junicode-italic.woff2')}" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="${this.a('style.css')}">${data ? ['app.mjs', 'ink.mjs', 'atlas.mjs', 'changes.mjs'].map(m => `<link rel="modulepreload" href="${this.a(m)}">`).join('') : ''}</head>
+<body class="${cls}"><a class="skip" href="#word">${T.skip}</a>
+<header class="top"><a class="mark" href="/${lang}">Vulgo</a><form id="look" role="search" action="/${lang}/${PATHS[lang].word}" method="get"><label for="q">${T.ui.look}</label><div class="box"><input id="q" name="q" type="search" placeholder="${T.ui.hint}" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="40" role="combobox" aria-expanded="false" aria-controls="found" aria-autocomplete="list"><button>${T.ui.go}</button><ul id="found" role="listbox" aria-label="${T.ui.look}" hidden></ul></div></form><nav>${Object.entries(T.nav).map(([k, t]) => `<a class="to-${k}" href="/${lang}/${PATHS[lang][k]}"${path.startsWith(`/${lang}/${PATHS[lang][k]}`) ? ' aria-current="page"' : ''}>${t}</a>`).join('')}<a class="tongue" lang="${o}" hreflang="${o}" href="${others}">${T.other}</a></nav></header>
+${main}
+${data ? `<script type="application/json" id="data">${JSON.stringify(data).replace(/</g, '\\u003c')}</script><script type="module" src="${this.a('app.mjs')}"></script>` : ''}${texts ? `<script type="application/json" id="texts">${JSON.stringify(texts).replace(/</g, '\\u003c')}</script>` : ''}${script ? `<script type="module" src="${this.a(script)}"></script>` : ''}<script type="module" src="${this.a('count.mjs')}" data-key="${POST}"></script></body></html>`;
+  }
+
+  /** The map, on a word. */
+  word(lang, e, home = false) {
+    const T = TEXTS[lang], U = T.ui, n = lang === 'fr' ? 1 : 0, o = lang === 'en' ? 'fr' : 'en', living = ORDER.filter(c => e.F[c]?.length && c !== 'dlm'), rows = [...living.filter(c => MAJOR.includes(c)), ...living.filter(c => !MAJOR.includes(c))], means = e[lang] || e.en, few = 9;
+    const list = rows.map((c, i) => `<li${i >= few ? ' class="extra"' : ''}><button type="button" data-tongue="${c}"><b lang="${c.slice(0, 3).replace('-', '')}">${esc(e.F[c][0])}</b> <span>${TONGUES[c][n]}</span></button></li>`).join(''), g = this.guesses(e), lost = this.lost.map((i, k) => `<li><button type="button" data-town="${i}"><i>*${esc(g[k])}</i> <span>${esc(this.towns[i][lang])}</span></button></li>`).join('');
+    const some = rows.slice(0, 5).map(c => `${e.F[c][0]} (${TONGUES[c][n]})`).join(', ');
+    const main = `<main class="map" id="map"><section class="head" id="word"><h1 lang="la">${esc(e.f)}</h1><p class="means">${this.means(e, lang)}</p><p id="ways"></p><p class="try">${U.try} ${TRY.filter(k => k !== e.key).slice(0, 5).map(k => this.lexicon.get(k)).map(x => `<a href="${this.url(lang, x.key)}" data-word="${x.key}">${esc(x[lang].split(',')[0].replace(/^to /, ''))}</a>`).join(', ')}</p></section>
+<div class="sheet"><canvas id="ink" tabindex="0" role="application" aria-label="${esc(U.map)}"></canvas><canvas id="names" aria-hidden="true"></canvas><p id="tip" hidden></p><div class="lens"><button type="button" id="nearer" aria-label="${U.nearer}">+</button><button type="button" id="farther" aria-label="${U.farther}">−</button><button type="button" id="whole" hidden>${U.whole}</button></div></div>
+<section class="years" aria-label="${U.year}"><button type="button" id="play" aria-label="${U.play}"><svg viewBox="0 0 48 58" aria-hidden="true"><path class="drop" d="M24 1C29 14 46 24 46 38a22 19 0 0 1-44 0C2 24 19 14 24 1z"/><path class="go" d="M18 27v22l18-11z"/><path class="hold" d="M17 28h5v20h-5zM27 28h5v20h-5z"/></svg></button><div class="strip"><output id="year" for="when"></output><canvas id="strip" aria-hidden="true"></canvas><input id="when" type="range" min="100" max="2026" step="1" value="2026" aria-label="${U.year}"><ol class="marks" aria-hidden="true">${[100, 500, 1000, 1500].map(y => `<li style="left:${((y - 100) / 19.26).toFixed(2)}%">${y}</li>`).join('')}<li style="left:100%">${U.today}</li></ol></div></section>
+<aside class="slip" id="slip"><div id="all"><h2>${U.still}</h2><ul class="said">${list}</ul>${rows.length > few ? `<button type="button" id="more" class="plain" aria-expanded="false">${U.more}</button>` : ''}<h2>${U.gone}</h2><p class="note">${U.goneNote} <a href="/${lang}/${PATHS[lang].how}">${T.nav.how}</a></p><ul class="said lost">${lost}</ul><p class="note key">${U.ink}</p></div><div id="one" hidden></div></aside></main>`;
+    const regions = Object.fromEntries(Object.entries(T.regions).map(([k, [h, p]]) => [k, [h, cite(p)]]));
+    return this.frame(lang, { title: home ? T.title : T.wordTitle(e.f, means), about: home ? T.about : T.wordAbout(e.f, means, some), path: home ? '/' + lang : this.url(lang, e.key), others: home ? '/' + o : this.url(o, e.key), main, cls: 'atlas', robots: e.made ? 'noindex' : '', data: { a: `/a/${this.version}/`, home, word: this.data(e, lang), regions, tongues: Object.fromEntries(ORDER.map(c => [c, [TONGUES[c][n], TONGUES[c][2] ?? '']])), paths: PATHS[lang], other: PATHS[o].word, try: TRY.map(k => this.lexicon.get(k)).map(x => ({ key: x.key, form: x.f, means: x[lang] })) } });
+  }
+  means(e, lang) { const U = TEXTS[lang].ui, q = lang === 'fr' ? ['« ', ' »'] : ['“', '”']; return e.made ? esc(U.made) : `${q[0]}${esc(e[lang] || e.en)}${q[1]}, ${U.from} <i lang="la">${esc(e.w)}</i>`; }
+  /** The part of a page that changes with the word, for the page to swap in. */
+  part(lang, e) { const html = this.word(lang, e), pick = (a, b) => { const i = html.indexOf(a); return html.slice(i + a.length, html.indexOf(b, i)); }; return { word: this.data(e, lang), title: pick('<title>', '</title>').replace(/&quot;/g, '"').replace(/&amp;/g, '&'), means: pick('<p class="means">', '</p>'), try: pick('<p class="try">', '</p>'), all: pick('<div id="all">', '</div><div id="one"'), url: this.url(lang, e.key), other: this.url(lang === 'en' ? 'fr' : 'en', e.key) }; }
+  lost404(lang) { const fr = lang === 'fr'; return this.frame(lang, { title: fr ? 'Page introuvable | Vulgo' : 'Page not found | Vulgo', about: '', path: '/' + lang, others: '/' + (fr ? 'en' : 'fr'), robots: 'noindex', cls: 'read', main: `<main id="word"><h1>${fr ? 'Cette page n’existe pas' : 'There is no such page'}</h1><p><a href="/${lang}">${fr ? 'Aller à la carte' : 'Go to the map'}</a></p></main>` }); }
+  sitemap() { const words = this.lexicon.words.slice(0, 1500).filter(e => Object.keys(e.F).length > 5); return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${LANGS.flatMap(l => ['/' + l, ...['inn', 'how'].map(k => `/${l}/${PATHS[l][k]}`), ...LOST.map(n => `/${l}/${PATHS[l].tale}/${slug(n)}`), ...words.map(e => this.url(l, e.key))]).map(p => `<url><loc>${this.base}${p}</loc></url>`).join('')}</urlset>\n`; }
+}

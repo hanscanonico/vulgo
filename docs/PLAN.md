@@ -36,22 +36,32 @@ Design of record. What is built differs from it only where this file says so.
 - East of the line that Jireček drew, people spoke Greek, Coptic, Aramaic; Latin was the language of the army and the law.
   The map leaves that half as bare paper and says why.
 - One year per change for the whole Empire, then a delay with distance, is a simplification. So is one Latin per place.
-- Figures as measured in the lab on 28 varieties and the 200 commonest words: a language's own rules give 88 % of the sounds
-  and 53 % of the words exactly; hidden and guessed from its neighbours, 78 % and 24 %; plain Latin, unchanged, 68.5 % and
-  10 %. Town names, which the engine never saw: 76 % and 21 %. The site publishes the figures of the engine it runs.
+- Figures, on 28 varieties and the 200 commonest words of each (`data/how.json`): a language's own rules give 88.6 % of the
+  sounds and 54.4 % of the words exactly; hidden and guessed from its neighbours, 78.6 % and 24.9 %; plain Latin, unchanged,
+  68.9 % and 9.8 %. Italian, Corsican and Sardinian do better as plain Latin than guessed. The site publishes these figures, and
+  a test refuses any that are not those of the engine it runs.
 - A negative result worth telling: days of travel by road and sea predict a hidden language no better than plain kilometres.
 
 ## The engine
 
 - `latin`: spelling with long marks → sounds → the spoken Latin of about the year 100 to 200, the same everywhere.
-- `slots`: about 125 ordered switches. Each is a sound change with several outcomes that really happened somewhere, and a
+- `changes`: 123 ordered switches. Each is a sound change with several outcomes that really happened somewhere, and a
   year. A place is one choice per switch. A word goes through all of them in well under a tenth of a millisecond, so
   everything is grown in the visitor's browser.
-- The choices of 28 recorded varieties are fitted on Wiktionary's descendants of about 4,900 Latin words.
+- The choices of 28 recorded varieties are fitted on Wiktionary's descendants of about 4,900 Latin words. Where the 400
+  commonest words of a language leave two outcomes even, what every grammar states decides, then the neighbours.
 - Any other point: for each switch, the choice that would hurt the neighbours least, near ones counting more; borrowed words
   overrule.
 - When: a change starts where it belongs and reaches other places later, so borders move across the map.
 - Colour: every change pulls the ink a little along one of three directions, the principal axes of the switches.
+
+## What was built otherwise
+
+- Touching the map picks the nearest of 459 Roman towns, not any point.
+- The tale is cut down to words that Latin left nearly everywhere. The smallest words of the tale and of the inn (*the*, *with*)
+  are those of the nearest recorded language: no rule foretells them.
+- A town's page gives the road from Rome and the word in every town on the way, instead of its nearest living relatives.
+- Ordinary spelling hides whether a stressed e or o is open in eleven of the languages. There the engine is not held to it.
 
 ## The voice
 
